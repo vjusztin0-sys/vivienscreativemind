@@ -89,3 +89,11 @@ nav ul{flex-direction:column;align-items:flex-start;gap:.2rem;padding-bottom:1re
 .lb-prev{left:.5rem}
 .lb-next{right:.5rem}
 @media(max-width:700px){.lb-prev,.lb-next{font-size:3rem;padding:.5rem .6rem}}
+
+/* Hozzáadni a style.css végére */
+.story-picker{display:flex;gap:.75rem;flex-wrap:wrap;margin:1.5rem 0}
+.story-picker button{flex:1 1 14rem;text-align:left;padding:.8rem 1rem;border:2px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.story-picker button small{display:block;opacity:.7;font-weight:400}
+.story-picker button[aria-pressed="true"]{font-weight:700;background:rgba(127,127,127,.18)}
+.story[hidden]{display:none}
+.excerpt-end{font-style:italic;opacity:.8}
