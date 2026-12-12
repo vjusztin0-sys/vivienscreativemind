@@ -147,3 +147,6 @@ nav ul{flex-direction:column;align-items:flex-start;gap:.2rem;padding-bottom:1re
 .book-hook{font-size:1.25rem;line-height:1.55}
 .book-copy{max-width:46rem}
 @media(max-width:760px){.book-hero{grid-template-columns:1fr}.book-hero img{max-width:320px}}
+
+.christmas-promo{margin-top:3.5rem;padding-top:2.25rem;border-top:1px solid var(--line)}
+.christmas-promo h2{margin-top:0}
