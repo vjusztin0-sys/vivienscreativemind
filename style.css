@@ -97,3 +97,23 @@ nav ul{flex-direction:column;align-items:flex-start;gap:.2rem;padding-bottom:1re
 .story-picker button[aria-pressed="true"]{font-weight:700;background:rgba(127,127,127,.18)}
 .story[hidden]{display:none}
 .excerpt-end{font-style:italic;opacity:.8}
+
+/* Conversion-focused quick fixes */
+.hero{max-width:46rem;margin:0 0 2.5rem}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:.4rem 0 1rem}
+.hero p{font-size:1.12rem;color:var(--muted)}
+.eyebrow{margin:0;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--ink)!important}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+.cta-row .btn{display:inline-block}
+.hero-note{font-size:.98rem!important}
+.featured{margin-top:3rem}
+.featured>h2{font-size:2rem;margin-bottom:1.5rem}
+.featured-grid{grid-template-columns:repeat(3,1fr)}
+.featured .item h3{font-size:1.25rem;line-height:1.3;margin:0 0 .6rem}
+.price{font-weight:700;color:var(--ink)!important}
+.shop-intro{max-width:46rem;margin:0 0 2.5rem;color:var(--muted)}
+.shop-intro strong{color:var(--ink)}
+.footer-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+@media(max-width:900px){.featured-grid{grid-template-columns:1fr}}
