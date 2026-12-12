@@ -138,3 +138,12 @@ nav ul{flex-direction:column;align-items:flex-start;gap:.2rem;padding-bottom:1re
 
 /* Featured covers v3: show full book covers */
 .featured .item img{aspect-ratio:2/3;object-fit:contain;object-position:center;background:#efe8dc}
+
+/* Book landing pages */
+.lang-switch{font-size:.95rem;margin:0 0 1.5rem}
+.book-hero{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:2.5rem;align-items:start;margin-bottom:3rem}
+.book-hero img{width:100%;height:auto;object-fit:contain;background:#efe8dc;border:1px solid var(--line)}
+.book-hero h1{margin-top:0}
+.book-hook{font-size:1.25rem;line-height:1.55}
+.book-copy{max-width:46rem}
+@media(max-width:760px){.book-hero{grid-template-columns:1fr}.book-hero img{max-width:320px}}
