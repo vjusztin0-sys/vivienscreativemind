@@ -117,3 +117,21 @@ nav ul{flex-direction:column;align-items:flex-start;gap:.2rem;padding-bottom:1re
 .footer-links a{text-decoration:none}
 .footer-links a:hover{text-decoration:underline}
 @media(max-width:900px){.featured-grid{grid-template-columns:1fr}}
+
+/* Layout fixes v2 */
+.hero{max-width:56rem;margin:1rem 0 3rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.cta-row .btn,.page-actions .btn{display:inline-flex;align-items:center;justify-content:center;width:auto;flex:0 0 auto;padding:.65rem 1.25rem}
+.featured-grid{align-items:stretch}
+.featured .item{height:100%;border:1px solid var(--line);background:rgba(255,255,255,.28);padding:1rem}
+.featured .item img{aspect-ratio:4/3;object-fit:cover;object-position:center top;margin-bottom:1rem}
+.featured .item .btns{margin-top:auto}
+.page-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.page-heading h1{margin:0}
+.page-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.page-actions .btn{font-size:.92rem;padding:.45rem .9rem}
+.shop-intro .page-actions{margin-top:1rem}
+@media(max-width:700px){
+  .page-heading{align-items:flex-start;flex-direction:column}
+  .cta-row .btn{flex:0 1 auto}
+}
