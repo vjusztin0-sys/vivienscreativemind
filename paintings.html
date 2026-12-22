@@ -294,7 +294,7 @@
 </style>
 <div id="gallery-modal" role="dialog" aria-modal="true" aria-label="Virtual painting gallery">
 <canvas id="gallery-canvas"></canvas>
-<div class="gallery-ui"><strong>Virtual Gallery<span><span id="gallery-count">46 paintings</span> · Drag to turn left/right · Buttons or WASD to walk · Click a painting to enlarge</span></strong><button id="gallery-close" type="button">Close ✕</button></div>
+<div class="gallery-ui"><strong>Virtual Gallery<span><span id="gallery-count">46 paintings</span> · Drag to turn left/right · Buttons or WASD to walk · Click a painting to enlarge · New version</span></strong><button id="gallery-close" type="button">Close ✕</button></div>
 <div class="gallery-nav"><button data-turn="left" type="button" aria-label="Turn left">← Turn</button><button data-move="back" type="button">↓ Back</button><button data-move="forward" type="button">↑ Forward</button><button data-turn="right" type="button" aria-label="Turn right">Turn →</button></div>
 <div id="gallery-enlarge"><img alt=""><div id="gallery-caption"></div><button id="gallery-enlarge-close" type="button">Back to gallery</button></div>
 </div>
@@ -324,7 +324,7 @@ if(gl){
 }
 var buf=gl?gl.createBuffer():null;
 function quad(pts,color,tex){
- var uvs=[[0,1],[1,1],[1,0],[0,0]],order=[0,1,2,0,2,3],data=[];
+ var uvs=[[0,0],[1,0],[1,1],[0,1]] /* v=0 is image top row in WebGL without flipY: top vertices v=0, bottom v=1, paintings upright */,order=[0,1,2,0,2,3],data=[];
  order.forEach(function(i){data.push(pts[i][0],pts[i][1],pts[i][2],uvs[i][0],uvs[i][1]);});
  gl.bindBuffer(gl.ARRAY_BUFFER,buf);
  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),gl.STREAM_DRAW);
@@ -441,7 +441,7 @@ canvas.addEventListener('pointermove',function(e){
  if(!drag)return;
  var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
  drag.moved+=Math.abs(dx)+Math.abs(dy);
- yaw+=dx*.0045;pitch-=dy*.0025;clampCam();
+ yaw+=dx*.0045;pitch+=dy*.0025;clampCam();
  drag.x=e.clientX;drag.y=e.clientY;
 });
 canvas.addEventListener('pointercancel',function(){drag=null;});
