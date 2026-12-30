@@ -35,7 +35,7 @@ h1.intro{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-s
 .art .item .cat{margin:0;padding:0;text-transform:none;letter-spacing:.02em;font-size:.85rem;text-align:center}
 .item{display:flex;flex-direction:column}
 .item img{display:block;width:100%;height:auto;object-fit:contain;background:var(--surface);margin:0 0 1.1rem}
-.books .item img{aspect-ratio:2/3}
+.books .item img{aspect-ratio:2/3;object-fit:contain;background:#efe8dc}
 .games .item img{aspect-ratio:4/3}
 .art .item img{aspect-ratio:1/1;padding:.6rem;margin:0}
 .item h2{font-size:1.15rem;line-height:1.3;min-height:2.6em;margin:0 0 .6rem}
@@ -150,3 +150,6 @@ nav ul{flex-direction:column;align-items:flex-start;gap:.2rem;padding-bottom:1re
 
 .bundle-promo,.christmas-promo{margin-top:3.5rem;padding-top:2.25rem;border-top:1px solid var(--line)}
 .bundle-promo h2,.christmas-promo h2{margin-top:0}
+
+.sticky-buy{display:none}
+@media(max-width:700px){.sticky-buy{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 1rem;background:var(--surface,#fff);border-top:1px solid var(--line,#d8cbb8);font-size:.92rem}.sticky-buy a{padding:.5rem .9rem;background:var(--sand,#e8dcc8);color:var(--ink,#222);text-decoration:none;border:1px solid var(--sand,#e8dcc8);white-space:nowrap}body{padding-bottom:3.5rem}}
